@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.pnpm-store/
+.env
+.env.local
+tmp/
+uploads/
+*.gcode
+!docs/samples/*.stl
+*.log
+.DS_Store
+Thumbs.db
