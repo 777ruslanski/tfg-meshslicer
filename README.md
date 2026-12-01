@@ -11,9 +11,9 @@ Plataforma web de triaje geométrico, laminado desatendido (_headless slicing_) 
 
 ## PoC de laminado headless
 
-Para construir la imagen `meshslicer-slicer:poc`, laminar el cubo de muestra y mostrar el filamento consumido y el tiempo estimado:
+Para construir la imagen `meshslicer-slicer:bambu-poc`, laminar el cubo de muestra y mostrar el filamento consumido y el tiempo estimado:
 
 - Windows PowerShell: `.\docker\slicer\test-poc.ps1`
 - Linux/macOS: `sh docker/slicer/test-poc.sh`
 
-El G-code se genera en `docker/slicer/output/cube.gcode`. Si falta la muestra binaria, los scripts la crean mediante `docs/samples/generate-cube.js`.
+La imagen fija Bambu Studio CLI 2.9.2.62 y verifica en el G-code que el skirt está desactivado y que los soportes automáticos tipo árbol usan el umbral predeterminado de 30°. También lamina un voladizo de validación para comprobar que se crean trayectorias de soporte. El G-code de la muestra se genera en `docker/slicer/output/cube.gcode`. Si faltan las muestras binarias, los scripts las crean mediante los generadores de `docs/samples`.
